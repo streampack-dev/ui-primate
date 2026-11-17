@@ -90,11 +90,11 @@
         },
         "@primate/postgresql": {
           "specifier": "^0.14.0",
-          "resolution": "@primate/postgresql@0.14.0(9f3bb3223c86023be4ea054c9f29b534ceda0ae0e841ad1cf6a4ea08e54de2fe)"
+          "resolution": "@primate/postgresql@0.14.0(87e239f0edac6104504081e377fc56c69cfe3e3bcde4a683cf8a9b30bcad5824)"
         },
         "@primate/tailwind": {
           "specifier": "^0.13.0",
-          "resolution": "@primate/tailwind@0.13.0(05a35d241f691b75854f7b4406fc9bfc9463417dc3a273cfe0b606b7fcf3e4ba)"
+          "resolution": "@primate/tailwind@0.13.0(a7f3343db379620736c9ad16d1896bac7cd4ab43d6b38870c70ff224da2d4cc8)"
         },
         "@resvg/resvg-js": {
           "specifier": "^2.6.2",
@@ -106,7 +106,7 @@
         },
         "@streampack-dev/masthead": {
           "specifier": "^0.5.6",
-          "resolution": "@streampack-dev/masthead@0.5.6"
+          "resolution": "@streampack-dev/masthead@0.5.7"
         },
         "busboy": {
           "specifier": "^1.6.0",
@@ -130,7 +130,7 @@
         },
         "marko": {
           "specifier": "^6.4.15",
-          "resolution": "marko@6.4.15"
+          "resolution": "marko@6.4.16"
         },
         "openapi-fetch": {
           "specifier": "^0.17.0",
@@ -142,11 +142,11 @@
         },
         "pema": {
           "specifier": "^0.14.0",
-          "resolution": "pema@0.14.0"
+          "resolution": "pema@0.14.2"
         },
         "primate": {
           "specifier": "^0.45.0",
-          "resolution": "primate@0.45.0"
+          "resolution": "primate@0.45.2"
         },
         "sanitize-html": {
           "specifier": "^2.18.2",
@@ -196,7 +196,7 @@
         },
         "playwright": {
           "specifier": "^1.65.0",
-          "resolution": "playwright@1.65.0"
+          "resolution": "playwright@1.65.1"
         },
         "testcontainers": {
           "specifier": "^12.2.0",
@@ -481,15 +481,15 @@
         }
       }
     },
-    "@marko/compiler@5.43.2": {
+    "@marko/compiler@5.43.4": {
       "name": "@marko/compiler",
-      "version": "5.43.2",
-      "resolved": "https://registry.npmjs.org/@marko/compiler/-/compiler-5.43.2.tgz",
-      "integrity": "sha512-bdtlZ/qN2bE3c6fmIEJ2fBbq82clJNuNmFQrZWHV3WEPQzFnSpUYNAblhayOKaZ0UgjunjsQZyCVkhuBm81xtA==",
+      "version": "5.43.4",
+      "resolved": "https://registry.npmjs.org/@marko/compiler/-/compiler-5.43.4.tgz",
+      "integrity": "sha512-8zIxG3Juf64uSHteNHtzZtsGs5x0ViWHccosNrpVMj8qOXFvmgykfYj4xUJFDYgDVg4LRSaHjk9HKtOa1WsNGQ==",
       "dependencies": {
         "htmljs-parser": {
-          "specifier": "^5.20.0",
-          "resolution": "htmljs-parser@5.20.0"
+          "specifier": "^5.22.2",
+          "resolution": "htmljs-parser@5.22.2"
         },
         "jsesc": {
           "specifier": "^3.1.0",
@@ -543,11 +543,11 @@
       "resolved": "https://registry.npmjs.org/@oxc-project/types/-/types-0.156.0.tgz",
       "integrity": "sha512-1Duyg48TdJNdyhEB8Xn1L36bT9Pv6GUtlKjHxOys8xkaF/rQq3XJE+bAurSK/AgIz5mGFsb77cn9Pb20+WCScw=="
     },
-    "@primate/core@0.14.0": {
+    "@primate/core@0.14.2": {
       "name": "@primate/core",
-      "version": "0.14.0",
-      "resolved": "https://registry.npmjs.org/@primate/core/-/core-0.14.0.tgz",
-      "integrity": "sha512-SvYCt8YaM886bAXNCR5/Ed2wonptx3AsMn0Vekn0oZsBZcXd38Q7KYiUb8E5IjB3g7ZYVYYtSj2YZUVgBQcrHA==",
+      "version": "0.14.2",
+      "resolved": "https://registry.npmjs.org/@primate/core/-/core-0.14.2.tgz",
+      "integrity": "sha512-VgYhQ/nlxik4xqbTCumTT1fEfW5xjYe4OrdXJsf+W7Lh0c6zBtpiI3iiTrMjxbqLdhVNn47ij4ykNNXgeja8+w==",
       "dependencies": {
         "@rcompat/assert": {
           "specifier": "^0.16.0",
@@ -610,8 +610,8 @@
           "resolution": "esbuild@0.28.2"
         },
         "pema": {
-          "specifier": "^0.14.0",
-          "resolution": "pema@0.14.0"
+          "specifier": "^0.14.2",
+          "resolution": "pema@0.14.2"
         }
       }
     },
@@ -623,11 +623,11 @@
       "dependencies": {
         "@marko/compiler": {
           "specifier": "^5.42.10",
-          "resolution": "@marko/compiler@5.43.2"
+          "resolution": "@marko/compiler@5.43.4"
         },
         "@primate/core": {
           "specifier": "^0.14.0",
-          "resolution": "@primate/core@0.14.0"
+          "resolution": "@primate/core@0.14.2"
         },
         "@rcompat/fs": {
           "specifier": "^0.39.0",
@@ -639,11 +639,11 @@
         },
         "marko": {
           "specifier": "^6.4.0",
-          "resolution": "marko@6.4.15"
+          "resolution": "marko@6.4.16"
         }
       }
     },
-    "@primate/postgresql@0.14.0(9f3bb3223c86023be4ea054c9f29b534ceda0ae0e841ad1cf6a4ea08e54de2fe)": {
+    "@primate/postgresql@0.14.0(87e239f0edac6104504081e377fc56c69cfe3e3bcde4a683cf8a9b30bcad5824)": {
       "name": "@primate/postgresql",
       "version": "0.14.0",
       "resolved": "https://registry.npmjs.org/@primate/postgresql/-/postgresql-0.14.0.tgz",
@@ -651,7 +651,7 @@
       "dependencies": {
         "@primate/core": {
           "specifier": "^0.14.0",
-          "resolution": "@primate/core@0.14.0"
+          "resolution": "@primate/core@0.14.2"
         },
         "@rcompat/assert": {
           "specifier": "^0.16.0",
@@ -663,7 +663,7 @@
         },
         "pema": {
           "specifier": "^0.14.0",
-          "resolution": "pema@0.14.0"
+          "resolution": "pema@0.14.2"
         },
         "postgres": {
           "specifier": "^4.1.1",
@@ -674,13 +674,13 @@
         "primate": "^0.45.0"
       },
       "peerContext": {
-        "primate": "0.45.0"
+        "primate": "0.45.2"
       },
       "resolutionContext": {
-        "primate": "primate@0.45.0"
+        "primate": "primate@0.45.2"
       }
     },
-    "@primate/tailwind@0.13.0(05a35d241f691b75854f7b4406fc9bfc9463417dc3a273cfe0b606b7fcf3e4ba)": {
+    "@primate/tailwind@0.13.0(a7f3343db379620736c9ad16d1896bac7cd4ab43d6b38870c70ff224da2d4cc8)": {
       "name": "@primate/tailwind",
       "version": "0.13.0",
       "resolved": "https://registry.npmjs.org/@primate/tailwind/-/tailwind-0.13.0.tgz",
@@ -688,7 +688,7 @@
       "dependencies": {
         "@primate/core": {
           "specifier": "^0.14.0",
-          "resolution": "@primate/core@0.14.0"
+          "resolution": "@primate/core@0.14.2"
         },
         "@rcompat/fs": {
           "specifier": "^0.39.0",
@@ -708,7 +708,7 @@
         },
         "pema": {
           "specifier": "^0.14.0",
-          "resolution": "pema@0.14.0"
+          "resolution": "pema@0.14.2"
         },
         "postcss": {
           "specifier": "^8.5.28",
@@ -720,11 +720,11 @@
         "tailwindcss": "4"
       },
       "peerContext": {
-        "primate": "0.45.0",
+        "primate": "0.45.2",
         "tailwindcss": "4.3.5"
       },
       "resolutionContext": {
-        "primate": "primate@0.45.0",
+        "primate": "primate@0.45.2",
         "tailwindcss": "tailwindcss@4.3.5"
       }
     },
@@ -1333,11 +1333,11 @@
       "resolved": "https://nexus.streampack.dev/repository/npm-group/@streampack-dev/clientjs/-/clientjs-0.2.7.tgz",
       "integrity": "sha512-JaFhiIPDa6k/mpYdaNblGWVEIA5pDA7mSijZDHO9vRpQavitEeJ345Ydgg7RvuhbLTh2JCI3TmZmPJ9mTjpEXA=="
     },
-    "@streampack-dev/masthead@0.5.6": {
+    "@streampack-dev/masthead@0.5.7": {
       "name": "@streampack-dev/masthead",
-      "version": "0.5.6",
-      "resolved": "https://nexus.streampack.dev/repository/npm-group/@streampack-dev/masthead/-/masthead-0.5.6.tgz",
-      "integrity": "sha512-kMKHIfKYawBq/PH2C6zxSExmySQOvgTARMbYkgb93j2L4kD6FpLPTONuhIw87jNS+ktqIZhR1r8RRTlizFCmQQ=="
+      "version": "0.5.7",
+      "resolved": "https://nexus.streampack.dev/repository/npm-group/@streampack-dev/masthead/-/masthead-0.5.7.tgz",
+      "integrity": "sha512-YH5xmTvfMokvKJwOdJqvG+FVEkGskj1vj4ySfSm1J6WHwia0NgAEo6kkQfKCwd02syOs+LC8DI25+vo/OzGdyA=="
     },
     "@tailwindcss/node@4.3.5": {
       "name": "@tailwindcss/node",
@@ -3608,11 +3608,11 @@
       "resolved": "https://registry.npmjs.org/html-escaper/-/html-escaper-2.0.2.tgz",
       "integrity": "sha512-H2iMtd0I4Mt5eYiapRdIDjp+XzelXQ0tFE4JS7YFwFevXXMmOp9myNrUvCg0D6ws8iqkRPBfKHgbwig1SmlLfg=="
     },
-    "htmljs-parser@5.20.0": {
+    "htmljs-parser@5.22.2": {
       "name": "htmljs-parser",
-      "version": "5.20.0",
-      "resolved": "https://registry.npmjs.org/htmljs-parser/-/htmljs-parser-5.20.0.tgz",
-      "integrity": "sha512-hgqpYBbHzoNE0CYVhy1kWj9oPT98v+2VlKLHuap5Baqq2daGSELcKBQg4oLdGo1XjPBm+snPj86mdcZu+dhWJg=="
+      "version": "5.22.2",
+      "resolved": "https://registry.npmjs.org/htmljs-parser/-/htmljs-parser-5.22.2.tgz",
+      "integrity": "sha512-WmntaCBYZySyHNIjgOB4US2LakDmpynErk8Azm4mVMwqw0mNLgewhL2UyFWInq22oY07Z+RaLYUz4/GvdodWaQ=="
     },
     "htmlparser2@12.0.0": {
       "name": "htmlparser2",
@@ -4142,15 +4142,15 @@
         }
       }
     },
-    "marko@6.4.15": {
+    "marko@6.4.16": {
       "name": "marko",
-      "version": "6.4.15",
-      "resolved": "https://registry.npmjs.org/marko/-/marko-6.4.15.tgz",
-      "integrity": "sha512-4UxSLDgxJQN3/DZLRL3LaS0BrRU3JXcMDA3Wkb3IghuTPfIhGBkzBfXFaD5SYDxP0soxGBQFuJxhdcoeg+7CiQ==",
+      "version": "6.4.16",
+      "resolved": "https://registry.npmjs.org/marko/-/marko-6.4.16.tgz",
+      "integrity": "sha512-fx68Qd0iwl/IBqTHSaeTIQivFFWUKXUHGsjptb77cmGeGI6o2A+G0f3iFVxf903szF1mVOZsewKLzUFjTCCVJA==",
       "dependencies": {
         "@marko/compiler": {
-          "specifier": "^5.43.0",
-          "resolution": "@marko/compiler@5.43.2"
+          "specifier": "^5.43.4",
+          "resolution": "@marko/compiler@5.43.4"
         },
         "csstype": {
           "specifier": "^3.2.3",
@@ -4478,11 +4478,11 @@
       "resolved": "https://registry.npmjs.org/pele/-/pele-1.13.0.tgz",
       "integrity": "sha512-Ie8UKY9x00MsuR3jO6AzUwzK2Z6MIV3Tf4EDdITiuk8Uaz8K7g0R082WqsqNaSU8DdgkrRvZThzhit83mi/uiw=="
     },
-    "pema@0.14.0": {
+    "pema@0.14.2": {
       "name": "pema",
-      "version": "0.14.0",
-      "resolved": "https://registry.npmjs.org/pema/-/pema-0.14.0.tgz",
-      "integrity": "sha512-Oo6YhYDEbIqfVt7+FjhUvbHNdiMsdBOFDRlRXhHpdE9ntOwJd2ZnW1Ih6VDFa/o8YNij2IE4NQZldXTz2DeIYw==",
+      "version": "0.14.2",
+      "resolved": "https://registry.npmjs.org/pema/-/pema-0.14.2.tgz",
+      "integrity": "sha512-vFnf+SPE1TLw9Pb4CxpFs5MU56B/+b05wHLBsSVZyoZxKXIG+dShOwRn0MPpkoB6/zkVqdNyyMBMO373oZH+PA==",
       "dependencies": {
         "@rcompat/assert": {
           "specifier": "^0.16.0",
@@ -4520,15 +4520,21 @@
       "resolved": "https://registry.npmjs.org/playwright-core/-/playwright-core-1.65.0.tgz",
       "integrity": "sha512-vNSKgH6YqtN7cdT/L334zo0a+YwkrpicyrHJlWWPIm/Q+Nn2SWInil01oT0mbu96U4GgoRtCYQD9CzJQgju+lA=="
     },
-    "playwright@1.65.0": {
+    "playwright-core@1.65.1": {
+      "name": "playwright-core",
+      "version": "1.65.1",
+      "resolved": "https://registry.npmjs.org/playwright-core/-/playwright-core-1.65.1.tgz",
+      "integrity": "sha512-hqPpz7blSMPxWVdoeE1yiBSzXsKiVOd2k+kjCvmUywD2GPO2Dd9HfcWnq9NN0GHbNZDFgZ9JfBFr+X5/BLo0qw=="
+    },
+    "playwright@1.65.1": {
       "name": "playwright",
-      "version": "1.65.0",
-      "resolved": "https://registry.npmjs.org/playwright/-/playwright-1.65.0.tgz",
-      "integrity": "sha512-F3AMWcR44qMBt4kq+6Kb6mX7bjGXshktKFOPULd7reED6ZJWevjbNRqysP7q+AATE9kdPEZBibex1BYsvpVoeA==",
+      "version": "1.65.1",
+      "resolved": "https://registry.npmjs.org/playwright/-/playwright-1.65.1.tgz",
+      "integrity": "sha512-vJ1FuoOrNwOKHUIVEvSt3jT1L+wjjDpwhwIstKtfvTh8XIG4FG4bIFuvNdMxi81LGfAhUgUZleVFaOLY4RIUUw==",
       "dependencies": {
         "playwright-core": {
-          "specifier": "1.65.0",
-          "resolution": "playwright-core@1.65.0"
+          "specifier": "1.65.1",
+          "resolution": "playwright-core@1.65.1"
         }
       }
     },
@@ -4576,15 +4582,15 @@
         }
       }
     },
-    "primate@0.45.0": {
+    "primate@0.45.2": {
       "name": "primate",
-      "version": "0.45.0",
-      "resolved": "https://registry.npmjs.org/primate/-/primate-0.45.0.tgz",
-      "integrity": "sha512-nt5g0/XP5FsOVH6PUmwGxdziATTzKCsgZ/ZFDmbRHMdRlR6HkFAQEnzKCeZqFYWBmec3SPlq6cgGiR00cB29CA==",
+      "version": "0.45.2",
+      "resolved": "https://registry.npmjs.org/primate/-/primate-0.45.2.tgz",
+      "integrity": "sha512-hohCzRB2LG33X1tKm8EC7yzC6WiXNDgqGYwQMfLY2Ml3fVAXcjSNqBZaI4JZDKlRo0gMG7N6U5zglCyLUSG67Q==",
       "dependencies": {
         "@primate/core": {
-          "specifier": "^0.14.0",
-          "resolution": "@primate/core@0.14.0"
+          "specifier": "^0.14.2",
+          "resolution": "@primate/core@0.14.2"
         },
         "@rcompat/cli": {
           "specifier": "^0.29.0",
