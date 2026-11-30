@@ -20,7 +20,7 @@
         "lightningcss@1.33.0": "lightningcss@1.33.0#43ea770e85d4f50f77f2f17d619ea310ced103bb3a3376aebb0d4788376bc4e7",
         "rolldown@1.2.19": "rolldown@1.2.19#4e8184f092cd20ad1486f678b648bd78e5ca6e25aec05962b1061a21fb84b49d",
         "typescript@7.0.2": "typescript@7.0.2#5f36dde6408fa7da85f76373c9d24a0ce362b0f6dc3ed92a16e5faab50318638",
-        "vite@8.3.8(9012776e006ef86dbd80bd8b746b9f8a5b0e825ae84bbe3e6043be4fca7d26b6)": "vite@8.3.8(9012776e006ef86dbd80bd8b746b9f8a5b0e825ae84bbe3e6043be4fca7d26b6)#19bc7117de09babefb4e404fe98be144e679909ab78dfa67e308d0cb26121a6f"
+        "vite@8.3.8(d3308a991af3b60b1d63e5cfaf0a8a0b296b52300a351f30dede7403b15bc95c)": "vite@8.3.8(d3308a991af3b60b1d63e5cfaf0a8a0b296b52300a351f30dede7403b15bc95c)#2b09d18e8ef60598a27f41167eb62a58613530ac08439611e775c5850f5eaf96"
       }
     },
     "linux/arm64/musl": {
@@ -39,7 +39,7 @@
         "lightningcss@1.33.0": "lightningcss@1.33.0#7a01430a32664d577fd2f0e612987d591ef65a707bba1f2e7b1499e27ab236de",
         "rolldown@1.2.19": "rolldown@1.2.19#37ca30e6bfefb680b7c3cb2b3c96adc59519a18928858e051cf3d7f79ca1c69c",
         "typescript@7.0.2": "typescript@7.0.2#8cc10ca8b7ba0ddff22811cd6e9f645d9ae20872d1969b274a88f0e7e85c1807",
-        "vite@8.3.8(9012776e006ef86dbd80bd8b746b9f8a5b0e825ae84bbe3e6043be4fca7d26b6)": "vite@8.3.8(9012776e006ef86dbd80bd8b746b9f8a5b0e825ae84bbe3e6043be4fca7d26b6)#c5826875b6affaa96c0a0e9fd9aff5a83a40d0dabca257c6fd0e8debd4779c2a"
+        "vite@8.3.8(d3308a991af3b60b1d63e5cfaf0a8a0b296b52300a351f30dede7403b15bc95c)": "vite@8.3.8(d3308a991af3b60b1d63e5cfaf0a8a0b296b52300a351f30dede7403b15bc95c)#d8a7abfa46162a645bfb863ad44e2cf9dd565b2f3d9e23cd7259217ffd62c74d"
       }
     },
     "linux/x64/glibc": {
@@ -58,7 +58,7 @@
         "lightningcss@1.33.0": "lightningcss@1.33.0#055fcfdc748da4399e6614763b0a9c595c3ea922b2cf013ef24e5d021bc20e0d",
         "rolldown@1.2.19": "rolldown@1.2.19#fdf0343f3c38a540328eb540faec80358bc13f77f97e1aecda88d17d0fa9b1cd",
         "typescript@7.0.2": "typescript@7.0.2#f311ebbcaa9c2f1cb7a6b0cf593a765013a424eea5cc3004382caa950543c681",
-        "vite@8.3.8(9012776e006ef86dbd80bd8b746b9f8a5b0e825ae84bbe3e6043be4fca7d26b6)": "vite@8.3.8(9012776e006ef86dbd80bd8b746b9f8a5b0e825ae84bbe3e6043be4fca7d26b6)#c5826875b6affaa96c0a0e9fd9aff5a83a40d0dabca257c6fd0e8debd4779c2a"
+        "vite@8.3.8(d3308a991af3b60b1d63e5cfaf0a8a0b296b52300a351f30dede7403b15bc95c)": "vite@8.3.8(d3308a991af3b60b1d63e5cfaf0a8a0b296b52300a351f30dede7403b15bc95c)#d8a7abfa46162a645bfb863ad44e2cf9dd565b2f3d9e23cd7259217ffd62c74d"
       }
     },
     "linux/x64/musl": {
@@ -77,7 +77,7 @@
         "lightningcss@1.33.0": "lightningcss@1.33.0#055fcfdc748da4399e6614763b0a9c595c3ea922b2cf013ef24e5d021bc20e0d",
         "rolldown@1.2.19": "rolldown@1.2.19#fdf0343f3c38a540328eb540faec80358bc13f77f97e1aecda88d17d0fa9b1cd",
         "typescript@7.0.2": "typescript@7.0.2#f311ebbcaa9c2f1cb7a6b0cf593a765013a424eea5cc3004382caa950543c681",
-        "vite@8.3.8(9012776e006ef86dbd80bd8b746b9f8a5b0e825ae84bbe3e6043be4fca7d26b6)": "vite@8.3.8(9012776e006ef86dbd80bd8b746b9f8a5b0e825ae84bbe3e6043be4fca7d26b6)#c5826875b6affaa96c0a0e9fd9aff5a83a40d0dabca257c6fd0e8debd4779c2a"
+        "vite@8.3.8(d3308a991af3b60b1d63e5cfaf0a8a0b296b52300a351f30dede7403b15bc95c)": "vite@8.3.8(d3308a991af3b60b1d63e5cfaf0a8a0b296b52300a351f30dede7403b15bc95c)#d8a7abfa46162a645bfb863ad44e2cf9dd565b2f3d9e23cd7259217ffd62c74d"
       }
     }
   },
@@ -90,11 +90,11 @@
         },
         "@primate/postgresql": {
           "specifier": "^0.14.0",
-          "resolution": "@primate/postgresql@0.14.0(87e239f0edac6104504081e377fc56c69cfe3e3bcde4a683cf8a9b30bcad5824)"
+          "resolution": "@primate/postgresql@0.14.0(82861013ef3bd4b526ffd52cb557486c3025fe25a8f704ae237d3c0715492104)"
         },
         "@primate/tailwind": {
           "specifier": "^0.13.0",
-          "resolution": "@primate/tailwind@0.13.0(a7f3343db379620736c9ad16d1896bac7cd4ab43d6b38870c70ff224da2d4cc8)"
+          "resolution": "@primate/tailwind@0.13.0(1adb6bcd1849f5fcd880daf2b7d53e89ba24e7573f380c9fe58178a6dafad33c)"
         },
         "@resvg/resvg-js": {
           "specifier": "^2.6.2",
@@ -105,8 +105,8 @@
           "resolution": "@streampack-dev/clientjs@0.2.7"
         },
         "@streampack-dev/masthead": {
-          "specifier": "^0.5.6",
-          "resolution": "@streampack-dev/masthead@0.5.7"
+          "specifier": "^0.5.8",
+          "resolution": "@streampack-dev/masthead@0.5.8"
         },
         "busboy": {
           "specifier": "^1.6.0",
@@ -130,7 +130,7 @@
         },
         "marko": {
           "specifier": "^6.4.15",
-          "resolution": "marko@6.4.16"
+          "resolution": "marko@6.5.2"
         },
         "openapi-fetch": {
           "specifier": "^0.17.0",
@@ -146,15 +146,15 @@
         },
         "primate": {
           "specifier": "^0.45.0",
-          "resolution": "primate@0.45.2"
+          "resolution": "primate@0.45.3"
         },
         "sanitize-html": {
           "specifier": "^2.18.2",
           "resolution": "sanitize-html@2.18.2"
         },
         "satori": {
-          "specifier": "^0.63.2",
-          "resolution": "satori@0.63.2"
+          "specifier": "^0.64.1",
+          "resolution": "satori@0.64.1"
         },
         "tailwindcss": {
           "specifier": "^4.3.5",
@@ -164,11 +164,11 @@
       "devDependencies": {
         "@axe-core/playwright": {
           "specifier": "^4.13.0",
-          "resolution": "@axe-core/playwright@4.14.0(c787569491dd8858c22b19455c7cf50d6ef11316b1c383eac08218d9ff902ea0)"
+          "resolution": "@axe-core/playwright@4.14.1(f0840c2b8360cbbe304dc4c7b46607c793c09608935027f53cb2557379c3731a)"
         },
         "@testcontainers/postgresql": {
           "specifier": "^12.2.0",
-          "resolution": "@testcontainers/postgresql@12.2.1"
+          "resolution": "@testcontainers/postgresql@12.2.2"
         },
         "@types/busboy": {
           "specifier": "^1.5.5",
@@ -180,7 +180,7 @@
         },
         "@types/node": {
           "specifier": "^26.6.4",
-          "resolution": "@types/node@26.6.6"
+          "resolution": "@types/node@26.6.11"
         },
         "@types/sanitize-html": {
           "specifier": "^2.16.2",
@@ -188,7 +188,7 @@
         },
         "monocart-coverage-reports": {
           "specifier": "^3.2.1",
-          "resolution": "monocart-coverage-reports@3.2.1"
+          "resolution": "monocart-coverage-reports@3.3.1"
         },
         "node-html-parser": {
           "specifier": "^9.0.7",
@@ -200,7 +200,7 @@
         },
         "testcontainers": {
           "specifier": "^12.2.0",
-          "resolution": "testcontainers@12.2.1"
+          "resolution": "testcontainers@12.2.2"
         },
         "typescript": {
           "specifier": "^7.0.2",
@@ -208,17 +208,17 @@
         },
         "vitest": {
           "specifier": "^5.1.0",
-          "resolution": "vitest@5.1.0(b74cebf31ef9f023d13c8f4a7dfbd61f90ec11451e4f75f9bf389227f50ece3b)"
+          "resolution": "vitest@5.1.2(13295cd4417720ac871639f64d3d2015a5775c336ca7d5bdf1f13ce9804a1a95)"
         }
       },
       "peerProviders": {
         "playwright-core": {
           "specifier": ">= 1.0.0",
-          "resolution": "playwright-core@1.65.0"
+          "resolution": "playwright-core@1.65.1"
         },
         "vite": {
           "specifier": "^6.4.0 || ^7.0.0 || ^8.0.0",
-          "resolution": "vite@8.3.8(9012776e006ef86dbd80bd8b746b9f8a5b0e825ae84bbe3e6043be4fca7d26b6)"
+          "resolution": "vite@8.3.8(d3308a991af3b60b1d63e5cfaf0a8a0b296b52300a351f30dede7403b15bc95c)"
         }
       }
     }
@@ -230,25 +230,25 @@
       "resolved": "https://registry.npmjs.org/@alloc/quick-lru/-/quick-lru-5.3.0.tgz",
       "integrity": "sha512-U4+70Pc5ZS9osnCBCE5Jha/ciHM+Yp+CNMNC/7HvYbNRk1Ldd+f7qO65W5qfhu/TCv+/ozljlXXe9Nj8419DMA=="
     },
-    "@axe-core/playwright@4.14.0(c787569491dd8858c22b19455c7cf50d6ef11316b1c383eac08218d9ff902ea0)": {
+    "@axe-core/playwright@4.14.1(f0840c2b8360cbbe304dc4c7b46607c793c09608935027f53cb2557379c3731a)": {
       "name": "@axe-core/playwright",
-      "version": "4.14.0",
-      "resolved": "https://registry.npmjs.org/@axe-core/playwright/-/playwright-4.14.0.tgz",
-      "integrity": "sha512-SGUhG5PIHd2eMdpgBF2PyQLOhX+qyDR2PT4cmoS4Qk2ak+jX/rrSvst9l0PGv5WTHolKpUMvVmoHpr4cZgf1RQ==",
+      "version": "4.14.1",
+      "resolved": "https://registry.npmjs.org/@axe-core/playwright/-/playwright-4.14.1.tgz",
+      "integrity": "sha512-cSN1ijrWLnlOof22sPN4RtWGSoPpt7GzOVyOKomyhnPsy1fPNoRdBiJAUziuCRs8KoK50kKufiMUFt7itAuwOg==",
       "dependencies": {
         "axe-core": {
-          "specifier": "~4.14.0",
-          "resolution": "axe-core@4.14.0"
+          "specifier": "~4.14.1",
+          "resolution": "axe-core@4.14.1"
         }
       },
       "peerDependencies": {
         "playwright-core": ">= 1.0.0"
       },
       "peerContext": {
-        "playwright-core": "1.65.0"
+        "playwright-core": "1.65.1"
       },
       "resolutionContext": {
-        "playwright-core": "playwright-core@1.65.0"
+        "playwright-core": "playwright-core@1.65.1"
       }
     },
     "@balena/dockerignore@1.0.2": {
@@ -481,11 +481,11 @@
         }
       }
     },
-    "@marko/compiler@5.43.4": {
+    "@marko/compiler@5.43.6": {
       "name": "@marko/compiler",
-      "version": "5.43.4",
-      "resolved": "https://registry.npmjs.org/@marko/compiler/-/compiler-5.43.4.tgz",
-      "integrity": "sha512-8zIxG3Juf64uSHteNHtzZtsGs5x0ViWHccosNrpVMj8qOXFvmgykfYj4xUJFDYgDVg4LRSaHjk9HKtOa1WsNGQ==",
+      "version": "5.43.6",
+      "resolved": "https://registry.npmjs.org/@marko/compiler/-/compiler-5.43.6.tgz",
+      "integrity": "sha512-G1KIbHct8xwHqsVaGLlDG70R1RBfCGUqkUJ8qFvgcjN1+LFAaZdbQ9siR5XorlPnhw6LnVYcFRoliz6ka5/u8g==",
       "dependencies": {
         "htmljs-parser": {
           "specifier": "^5.22.2",
@@ -543,11 +543,11 @@
       "resolved": "https://registry.npmjs.org/@oxc-project/types/-/types-0.156.0.tgz",
       "integrity": "sha512-1Duyg48TdJNdyhEB8Xn1L36bT9Pv6GUtlKjHxOys8xkaF/rQq3XJE+bAurSK/AgIz5mGFsb77cn9Pb20+WCScw=="
     },
-    "@primate/core@0.14.2": {
+    "@primate/core@0.14.3": {
       "name": "@primate/core",
-      "version": "0.14.2",
-      "resolved": "https://registry.npmjs.org/@primate/core/-/core-0.14.2.tgz",
-      "integrity": "sha512-VgYhQ/nlxik4xqbTCumTT1fEfW5xjYe4OrdXJsf+W7Lh0c6zBtpiI3iiTrMjxbqLdhVNn47ij4ykNNXgeja8+w==",
+      "version": "0.14.3",
+      "resolved": "https://registry.npmjs.org/@primate/core/-/core-0.14.3.tgz",
+      "integrity": "sha512-71mjaCvk8AVs6WVavogXferAkC9+87cpUE8yrQe7ISlQh+SseeBTL1E1I7Tpv53ApQkTUlDVC5TcnRqFhbSGQA==",
       "dependencies": {
         "@rcompat/assert": {
           "specifier": "^0.16.0",
@@ -623,11 +623,11 @@
       "dependencies": {
         "@marko/compiler": {
           "specifier": "^5.42.10",
-          "resolution": "@marko/compiler@5.43.4"
+          "resolution": "@marko/compiler@5.43.6"
         },
         "@primate/core": {
           "specifier": "^0.14.0",
-          "resolution": "@primate/core@0.14.2"
+          "resolution": "@primate/core@0.14.3"
         },
         "@rcompat/fs": {
           "specifier": "^0.39.0",
@@ -639,11 +639,11 @@
         },
         "marko": {
           "specifier": "^6.4.0",
-          "resolution": "marko@6.4.16"
+          "resolution": "marko@6.5.2"
         }
       }
     },
-    "@primate/postgresql@0.14.0(87e239f0edac6104504081e377fc56c69cfe3e3bcde4a683cf8a9b30bcad5824)": {
+    "@primate/postgresql@0.14.0(82861013ef3bd4b526ffd52cb557486c3025fe25a8f704ae237d3c0715492104)": {
       "name": "@primate/postgresql",
       "version": "0.14.0",
       "resolved": "https://registry.npmjs.org/@primate/postgresql/-/postgresql-0.14.0.tgz",
@@ -651,7 +651,7 @@
       "dependencies": {
         "@primate/core": {
           "specifier": "^0.14.0",
-          "resolution": "@primate/core@0.14.2"
+          "resolution": "@primate/core@0.14.3"
         },
         "@rcompat/assert": {
           "specifier": "^0.16.0",
@@ -674,13 +674,13 @@
         "primate": "^0.45.0"
       },
       "peerContext": {
-        "primate": "0.45.2"
+        "primate": "0.45.3"
       },
       "resolutionContext": {
-        "primate": "primate@0.45.2"
+        "primate": "primate@0.45.3"
       }
     },
-    "@primate/tailwind@0.13.0(a7f3343db379620736c9ad16d1896bac7cd4ab43d6b38870c70ff224da2d4cc8)": {
+    "@primate/tailwind@0.13.0(1adb6bcd1849f5fcd880daf2b7d53e89ba24e7573f380c9fe58178a6dafad33c)": {
       "name": "@primate/tailwind",
       "version": "0.13.0",
       "resolved": "https://registry.npmjs.org/@primate/tailwind/-/tailwind-0.13.0.tgz",
@@ -688,7 +688,7 @@
       "dependencies": {
         "@primate/core": {
           "specifier": "^0.14.0",
-          "resolution": "@primate/core@0.14.2"
+          "resolution": "@primate/core@0.14.3"
         },
         "@rcompat/fs": {
           "specifier": "^0.39.0",
@@ -720,11 +720,11 @@
         "tailwindcss": "4"
       },
       "peerContext": {
-        "primate": "0.45.2",
+        "primate": "0.45.3",
         "tailwindcss": "4.3.5"
       },
       "resolutionContext": {
-        "primate": "primate@0.45.2",
+        "primate": "primate@0.45.3",
         "tailwindcss": "tailwindcss@4.3.5"
       }
     },
@@ -1333,11 +1333,11 @@
       "resolved": "https://nexus.streampack.dev/repository/npm-group/@streampack-dev/clientjs/-/clientjs-0.2.7.tgz",
       "integrity": "sha512-JaFhiIPDa6k/mpYdaNblGWVEIA5pDA7mSijZDHO9vRpQavitEeJ345Ydgg7RvuhbLTh2JCI3TmZmPJ9mTjpEXA=="
     },
-    "@streampack-dev/masthead@0.5.7": {
+    "@streampack-dev/masthead@0.5.8": {
       "name": "@streampack-dev/masthead",
-      "version": "0.5.7",
-      "resolved": "https://nexus.streampack.dev/repository/npm-group/@streampack-dev/masthead/-/masthead-0.5.7.tgz",
-      "integrity": "sha512-YH5xmTvfMokvKJwOdJqvG+FVEkGskj1vj4ySfSm1J6WHwia0NgAEo6kkQfKCwd02syOs+LC8DI25+vo/OzGdyA=="
+      "version": "0.5.8",
+      "resolved": "https://nexus.streampack.dev/repository/npm-group/@streampack-dev/masthead/-/masthead-0.5.8.tgz",
+      "integrity": "sha512-tC5bWD1S27l94Li7OAU8pbiUF65wOzTqbfO1SmGT/zBCtx7+HYqsjk5Y3LS1xsKhjREpfroGCDnKopIDvhrLnw=="
     },
     "@tailwindcss/node@4.3.5": {
       "name": "@tailwindcss/node",
@@ -1663,15 +1663,15 @@
         }
       }
     },
-    "@testcontainers/postgresql@12.2.1": {
+    "@testcontainers/postgresql@12.2.2": {
       "name": "@testcontainers/postgresql",
-      "version": "12.2.1",
-      "resolved": "https://registry.npmjs.org/@testcontainers/postgresql/-/postgresql-12.2.1.tgz",
-      "integrity": "sha512-MIbI5KjZ9M4SY4+xzxg/w4ZLBeV+Jd6ognXoWn7dh/mhIhBbn7ss0MiZHNg2XbCbu03BW9YQ9+H9xW8PFkJWaA==",
+      "version": "12.2.2",
+      "resolved": "https://registry.npmjs.org/@testcontainers/postgresql/-/postgresql-12.2.2.tgz",
+      "integrity": "sha512-ePhFeUswU6aHJ1HETznfnVKuR0KYtGkMfqE1DTltgSt21WokXFby/I+c7g/fPXSE9sfxfE+GtyoUeohejpVcSA==",
       "dependencies": {
         "testcontainers": {
-          "specifier": "^12.2.1",
-          "resolution": "testcontainers@12.2.1"
+          "specifier": "^12.2.2",
+          "resolution": "testcontainers@12.2.2"
         }
       }
     },
@@ -1695,7 +1695,7 @@
       "dependencies": {
         "@types/node": {
           "specifier": "*",
-          "resolution": "@types/node@26.6.6"
+          "resolution": "@types/node@26.6.11"
         }
       }
     },
@@ -1729,7 +1729,7 @@
       "dependencies": {
         "@types/node": {
           "specifier": "*",
-          "resolution": "@types/node@26.6.6"
+          "resolution": "@types/node@26.6.11"
         },
         "@types/ssh2": {
           "specifier": "*",
@@ -1749,7 +1749,7 @@
         },
         "@types/node": {
           "specifier": "*",
-          "resolution": "@types/node@26.6.6"
+          "resolution": "@types/node@26.6.11"
         },
         "@types/ssh2": {
           "specifier": "*",
@@ -1803,11 +1803,11 @@
         }
       }
     },
-    "@types/node@26.6.6": {
+    "@types/node@26.6.11": {
       "name": "@types/node",
-      "version": "26.6.6",
-      "resolved": "https://registry.npmjs.org/@types/node/-/node-26.6.6.tgz",
-      "integrity": "sha512-MzQj+8Kx3XI40OmUAE6Qoh58ZMNstNNMwn2nfd3qWsfe7nDNSqJNzes4njhz6AHwrSHOffSLwXU6yb474Q4aog==",
+      "version": "26.6.11",
+      "resolved": "https://registry.npmjs.org/@types/node/-/node-26.6.11.tgz",
+      "integrity": "sha512-uUyQ2XLEz+EXh34lmS3GhKrkqn/8FU7KUiKRpk347At2bmnMVWss45yz8b4FG/tUtmV1tV/+TVkITItPROyeeQ==",
       "dependencies": {
         "undici-types": {
           "specifier": "~8.9.0",
@@ -1824,34 +1824,6 @@
         "htmlparser2": {
           "specifier": "^12.0",
           "resolution": "htmlparser2@12.0.0"
-        }
-      }
-    },
-    "@types/ssh2-streams@0.1.13": {
-      "name": "@types/ssh2-streams",
-      "version": "0.1.13",
-      "resolved": "https://registry.npmjs.org/@types/ssh2-streams/-/ssh2-streams-0.1.13.tgz",
-      "integrity": "sha512-faHyY3brO9oLEA0QlcO8N2wT7R0+1sHWZvQ+y3rMLwdY1ZyS1z0W3t65j9PqT4HmQ6ALzNe7RZlNuCNE0wBSWA==",
-      "dependencies": {
-        "@types/node": {
-          "specifier": "*",
-          "resolution": "@types/node@26.6.6"
-        }
-      }
-    },
-    "@types/ssh2@0.5.52": {
-      "name": "@types/ssh2",
-      "version": "0.5.52",
-      "resolved": "https://registry.npmjs.org/@types/ssh2/-/ssh2-0.5.52.tgz",
-      "integrity": "sha512-lbLLlXxdCZOSJMCInKH2+9V/77ET2J6NPQHpFI0kda61Dd1KglJs+fPQBchizmzYSOJBgdTajhPqBO1xxLywvg==",
-      "dependencies": {
-        "@types/node": {
-          "specifier": "*",
-          "resolution": "@types/node@26.6.6"
-        },
-        "@types/ssh2-streams": {
-          "specifier": "*",
-          "resolution": "@types/ssh2-streams@0.1.13"
         }
       }
     },
@@ -1903,26 +1875,26 @@
         "x64"
       ]
     },
-    "@vitest/mocker@5.1.0(567f9f47dfbdabdea2a0dde42f371b6879433d1d14cef620dcee9e779fd104df)": {
+    "@vitest/mocker@5.1.2(567f9f47dfbdabdea2a0dde42f371b6879433d1d14cef620dcee9e779fd104df)": {
       "name": "@vitest/mocker",
-      "version": "5.1.0",
-      "resolved": "https://registry.npmjs.org/@vitest/mocker/-/mocker-5.1.0.tgz",
-      "integrity": "sha512-5umB9/jlWcqVS6fsrFmv5Gdnpu6wAUio/lEOwAmvB7v+lFo/IW2B9FhAD0p19GCULTgMzLCdUmuCDCnAzWgppQ==",
+      "version": "5.1.2",
+      "resolved": "https://registry.npmjs.org/@vitest/mocker/-/mocker-5.1.2.tgz",
+      "integrity": "sha512-UGc97wUIy0Ji2+9GxzHEJiOhiwkaukgE7VYcUNnjpX3sWnwQ8XogmNXX4WyOukxYgKb8Nh2XFa7KId0ZjpmVhQ==",
       "dependencies": {
         "@jridgewell/trace-mapping": {
           "specifier": "0.3.31",
           "resolution": "@jridgewell/trace-mapping@0.3.31"
         },
         "@vitest/spy": {
-          "specifier": "5.1.0",
-          "resolution": "@vitest/spy@5.1.0"
+          "specifier": "5.1.2",
+          "resolution": "@vitest/spy@5.1.2"
         },
         "estree-walker": {
           "specifier": "^3.0.3",
           "resolution": "estree-walker@3.0.3"
         },
         "magic-string": {
-          "specifier": "^1.4.3",
+          "specifier": "^1.4.5",
           "resolution": "magic-string@1.4.5"
         }
       },
@@ -1945,11 +1917,11 @@
         "vite": "vite@8.3.8"
       }
     },
-    "@vitest/spy@5.1.0": {
+    "@vitest/spy@5.1.2": {
       "name": "@vitest/spy",
-      "version": "5.1.0",
-      "resolved": "https://registry.npmjs.org/@vitest/spy/-/spy-5.1.0.tgz",
-      "integrity": "sha512-2DPO5OMHWKrBngC+fCmTQqemNF0gidRhp3lxbBmRhW+M1XJrfgPpqNqWVevXtn2f2ufD5ZaR1B6B641aAlcX5A=="
+      "version": "5.1.2",
+      "resolved": "https://registry.npmjs.org/@vitest/spy/-/spy-5.1.2.tgz",
+      "integrity": "sha512-PQl0/3+p9GaY71+MHywN6oyHfLhVDD5kcbm7oNRldA2F0ExMU3S8RQdnpteJ9gFAdK5P6KCgE6LqCpUgy57KzA=="
     },
     "abort-controller@3.0.0": {
       "name": "abort-controller",
@@ -2157,11 +2129,11 @@
         "postcss": "postcss@8.5.32"
       }
     },
-    "axe-core@4.14.0": {
+    "axe-core@4.14.1": {
       "name": "axe-core",
-      "version": "4.14.0",
-      "resolved": "https://registry.npmjs.org/axe-core/-/axe-core-4.14.0.tgz",
-      "integrity": "sha512-9WTZxEjsZ7b13TH8JPmbV2z8CHbl80/2hm3XPEG4JgNdQLK81IBRXmSxHfMAOkSqQeRxT/0dwNDz2GOm3zzpcQ=="
+      "version": "4.14.1",
+      "resolved": "https://registry.npmjs.org/axe-core/-/axe-core-4.14.1.tgz",
+      "integrity": "sha512-FHfa+lmNjQZfJz1q8wKqIDwC6DExcHt/pkjNQb09a3NPjCKg2rhu5qb2S4r76ASyFNNtuFooJpZe37OgudVGtQ=="
     },
     "b4a@1.9.0": {
       "name": "b4a",
@@ -2639,12 +2611,6 @@
       "version": "0.1.0",
       "resolved": "https://registry.npmjs.org/css-background-parser/-/css-background-parser-0.1.0.tgz",
       "integrity": "sha512-2EZLisiZQ+7m4wwur/qiYJRniHX4K5Tc9w93MT3AS0WS1u5kaZ4FKXlOTBhOjc+CgEgPiGY+fX1yWD8UwpEqUA=="
-    },
-    "css-box-shadow@1.0.0-3": {
-      "name": "css-box-shadow",
-      "version": "1.0.0-3",
-      "resolved": "https://registry.npmjs.org/css-box-shadow/-/css-box-shadow-1.0.0-3.tgz",
-      "integrity": "sha512-9jaqR6e7Ohds+aWwmhe6wILJ99xYQbfmK9QQB9CcMjDbTxPZjwEmUQpU91OG05Xgm8BahT5fW+svbsQGjS/zPg=="
     },
     "css-color-keywords@1.0.0": {
       "name": "css-color-keywords",
@@ -4142,15 +4108,15 @@
         }
       }
     },
-    "marko@6.4.16": {
+    "marko@6.5.2": {
       "name": "marko",
-      "version": "6.4.16",
-      "resolved": "https://registry.npmjs.org/marko/-/marko-6.4.16.tgz",
-      "integrity": "sha512-fx68Qd0iwl/IBqTHSaeTIQivFFWUKXUHGsjptb77cmGeGI6o2A+G0f3iFVxf903szF1mVOZsewKLzUFjTCCVJA==",
+      "version": "6.5.2",
+      "resolved": "https://registry.npmjs.org/marko/-/marko-6.5.2.tgz",
+      "integrity": "sha512-BTSIKb8S7RLfnBFNF0POhX/JPv7ZZTRjiyC/Glg4E/BERUC7wjk8lTqnWNNT3S1OOa/01dqulJ9ctTq/o/yQCw==",
       "dependencies": {
         "@marko/compiler": {
-          "specifier": "^5.43.4",
-          "resolution": "@marko/compiler@5.43.4"
+          "specifier": "^5.43.6",
+          "resolution": "@marko/compiler@5.43.6"
         },
         "csstype": {
           "specifier": "^3.2.3",
@@ -4218,11 +4184,11 @@
       "resolved": "https://registry.npmjs.org/mkdirp/-/mkdirp-3.0.1.tgz",
       "integrity": "sha512-+NsyUUAZDmo6YVHzL/stxSu3t9YS1iljliy3BSDrXJ/dkn1KYdmtZODGGjLcc9XLgVVpH4KshHB8XmZgMhaBXg=="
     },
-    "monocart-coverage-reports@3.2.1": {
+    "monocart-coverage-reports@3.3.1": {
       "name": "monocart-coverage-reports",
-      "version": "3.2.1",
-      "resolved": "https://registry.npmjs.org/monocart-coverage-reports/-/monocart-coverage-reports-3.2.1.tgz",
-      "integrity": "sha512-iOsx8vvP4bZkmzS1v/hW7CTZNSm7PNDRdZgLdTc+WMFD2nH3TiT1oNqJBp424v9ZUpTQwgidIN5O09Cf34QMpA==",
+      "version": "3.3.1",
+      "resolved": "https://registry.npmjs.org/monocart-coverage-reports/-/monocart-coverage-reports-3.3.1.tgz",
+      "integrity": "sha512-olkC62pK7wWX/Ygd1Ls5pZiBo0DxObmdfkE1NWN83eeDbWjIryViG4C6wPFkWCXhjewbLoD2L72r0hrzLNJeCQ==",
       "dependencies": {
         "@jridgewell/sourcemap-codec": {
           "specifier": "^1.6.0",
@@ -4277,15 +4243,15 @@
           "resolution": "lz-utils@2.1.1"
         },
         "monocart-locator": {
-          "specifier": "^1.0.6",
-          "resolution": "monocart-locator@1.0.6"
+          "specifier": "^2.0.0",
+          "resolution": "monocart-locator@2.0.0"
         },
         "node-stream-zip": {
           "specifier": "^1.16.0",
           "resolution": "node-stream-zip@1.16.0"
         },
         "ws": {
-          "specifier": "^8.22.1",
+          "specifier": "^8.23.0",
           "resolution": "ws@8.23.0"
         },
         "yazl": {
@@ -4294,11 +4260,11 @@
         }
       }
     },
-    "monocart-locator@1.0.6": {
+    "monocart-locator@2.0.0": {
       "name": "monocart-locator",
-      "version": "1.0.6",
-      "resolved": "https://registry.npmjs.org/monocart-locator/-/monocart-locator-1.0.6.tgz",
-      "integrity": "sha512-P4DCDxeOhy59KexF3yx/kD7y64HVxHO0lskxjxAML9kTOvQnD2jTpZWFQFEFyyABx32at3t77mWLKftFfk1wHQ=="
+      "version": "2.0.0",
+      "resolved": "https://registry.npmjs.org/monocart-locator/-/monocart-locator-2.0.0.tgz",
+      "integrity": "sha512-2T/XzDj1VKcgQdxV6J+F77sei90GOWee8zdEcx4UmXh3oLUXl1p5MQ7R4dXQdUJRVyQdQ8zADTvyBHGroWDrAw=="
     },
     "ms@2.1.3": {
       "name": "ms",
@@ -4514,12 +4480,6 @@
       "resolved": "https://registry.npmjs.org/picomatch/-/picomatch-4.0.7.tgz",
       "integrity": "sha512-qcJu88Q2IWqJsDD529JKMdwGm/dvInW4HvQnRwiH9JtihJvzGOscDtHE3x1pBKeUOTysQ8kVmLnJ2kJu7yhcGA=="
     },
-    "playwright-core@1.65.0": {
-      "name": "playwright-core",
-      "version": "1.65.0",
-      "resolved": "https://registry.npmjs.org/playwright-core/-/playwright-core-1.65.0.tgz",
-      "integrity": "sha512-vNSKgH6YqtN7cdT/L334zo0a+YwkrpicyrHJlWWPIm/Q+Nn2SWInil01oT0mbu96U4GgoRtCYQD9CzJQgju+lA=="
-    },
     "playwright-core@1.65.1": {
       "name": "playwright-core",
       "version": "1.65.1",
@@ -4582,15 +4542,15 @@
         }
       }
     },
-    "primate@0.45.2": {
+    "primate@0.45.3": {
       "name": "primate",
-      "version": "0.45.2",
-      "resolved": "https://registry.npmjs.org/primate/-/primate-0.45.2.tgz",
-      "integrity": "sha512-hohCzRB2LG33X1tKm8EC7yzC6WiXNDgqGYwQMfLY2Ml3fVAXcjSNqBZaI4JZDKlRo0gMG7N6U5zglCyLUSG67Q==",
+      "version": "0.45.3",
+      "resolved": "https://registry.npmjs.org/primate/-/primate-0.45.3.tgz",
+      "integrity": "sha512-qnGh1I7+VXcV9U8RyF+CYcumS3QpJv3hTf+xnU0yaBgdsi13YgU0ZdaPi1mirS/8n40H0gouAe7Gta0WwLHtYA==",
       "dependencies": {
         "@primate/core": {
-          "specifier": "^0.14.2",
-          "resolution": "@primate/core@0.14.2"
+          "specifier": "^0.14.3",
+          "resolution": "@primate/core@0.14.3"
         },
         "@rcompat/cli": {
           "specifier": "^0.29.0",
@@ -4722,7 +4682,7 @@
         },
         "@types/node": {
           "specifier": ">=13.7.0",
-          "resolution": "@types/node@26.6.6"
+          "resolution": "@types/node@26.6.11"
         },
         "long": {
           "specifier": "^5.3.2",
@@ -5180,11 +5140,11 @@
         }
       }
     },
-    "satori@0.63.2": {
+    "satori@0.64.1": {
       "name": "satori",
-      "version": "0.63.2",
-      "resolved": "https://registry.npmjs.org/satori/-/satori-0.63.2.tgz",
-      "integrity": "sha512-h7dm4BRMo8F53l9vOXOIfJoqeVXuZvyz13VsvVuwJb72sLfq+8uddJIJcjLKLv2BqWzDvYIpzi3rvBBS+ETuvw==",
+      "version": "0.64.1",
+      "resolved": "https://registry.npmjs.org/satori/-/satori-0.64.1.tgz",
+      "integrity": "sha512-RJOegIhmH64nsSJ54oZQn+HvE35LoIcpEF4dF/qE0Ct47Y4S9lFk9fQ/igAsTrtjZKVbztTN+q+gAhs9QeqJ9A==",
       "dependencies": {
         "@shuding/opentype.js": {
           "specifier": "1.4.0-beta.0",
@@ -5193,10 +5153,6 @@
         "css-background-parser": {
           "specifier": "^0.1.0",
           "resolution": "css-background-parser@0.1.0"
-        },
-        "css-box-shadow": {
-          "specifier": "1.0.0-3",
-          "resolution": "css-box-shadow@1.0.0-3"
         },
         "css-gradient-parser": {
           "specifier": "^0.0.17",
@@ -5215,7 +5171,7 @@
           "resolution": "escape-html@1.0.3"
         },
         "fflate": {
-          "specifier": "0.7.3",
+          "specifier": "0.7.5",
           "override": "0.7.5",
           "resolution": "fflate@0.7.5"
         },
@@ -5266,22 +5222,6 @@
       "version": "1.0.1",
       "resolved": "https://registry.npmjs.org/split-ca/-/split-ca-1.0.1.tgz",
       "integrity": "sha512-Q5thBSxp5t8WPTTJQS59LrGqOZqOsrhDGDVm8azCqIBjSBd7nd9o2PM+mDulQQkh8h//4U6hFZnc/mul8t5pWQ=="
-    },
-    "ssh-remote-port-forward@1.0.4": {
-      "name": "ssh-remote-port-forward",
-      "version": "1.0.4",
-      "resolved": "https://registry.npmjs.org/ssh-remote-port-forward/-/ssh-remote-port-forward-1.0.4.tgz",
-      "integrity": "sha512-x0LV1eVDwjf1gmG7TTnfqIzf+3VPRz7vrNIjX6oYLbeCrf/PeVY6hkT68Mg+q02qXxQhrLjB0jfgvhevoCRmLQ==",
-      "dependencies": {
-        "@types/ssh2": {
-          "specifier": "^0.5.48",
-          "resolution": "@types/ssh2@0.5.52"
-        },
-        "ssh2": {
-          "specifier": "^1.4.0",
-          "resolution": "ssh2@1.17.0"
-        }
-      }
     },
     "ssh2@1.17.0": {
       "name": "ssh2",
@@ -5547,18 +5487,18 @@
         }
       }
     },
-    "testcontainers@12.2.1": {
+    "testcontainers@12.2.2": {
       "name": "testcontainers",
-      "version": "12.2.1",
-      "resolved": "https://registry.npmjs.org/testcontainers/-/testcontainers-12.2.1.tgz",
-      "integrity": "sha512-JfbCyOvLdzatwgqUI3AvYCwRW0P5mCkKQVBPO8U5qSH1efC2kHvnfWmi9VHloy1rAFG2MEqWZObRH4bq0gU1kQ==",
+      "version": "12.2.2",
+      "resolved": "https://registry.npmjs.org/testcontainers/-/testcontainers-12.2.2.tgz",
+      "integrity": "sha512-ndmRB+wQnCd7YkelXoUtLVUFUQ3CrbIPmldSWzY8p1pXy09lBC/Hm99RYRCL2brHve/xNWCJX35173peMj5LUg==",
       "dependencies": {
         "@balena/dockerignore": {
           "specifier": "^1.0.2",
           "resolution": "@balena/dockerignore@1.0.2"
         },
         "@types/dockerode": {
-          "specifier": "^4.0.1",
+          "specifier": "^4.0.2",
           "resolution": "@types/dockerode@4.0.2"
         },
         "archiver": {
@@ -5566,7 +5506,7 @@
           "resolution": "archiver@7.0.1"
         },
         "async-lock": {
-          "specifier": "^1.4.1",
+          "specifier": "^1.5.0",
           "resolution": "async-lock@1.5.0"
         },
         "byline": {
@@ -5597,9 +5537,9 @@
           "specifier": "^3.0.1",
           "resolution": "properties-reader@3.0.1"
         },
-        "ssh-remote-port-forward": {
-          "specifier": "^1.0.4",
-          "resolution": "ssh-remote-port-forward@1.0.4"
+        "ssh2": {
+          "specifier": "^1.17.0",
+          "resolution": "ssh2@1.17.0"
         },
         "tar-fs": {
           "specifier": "^3.1.3",
@@ -5610,7 +5550,7 @@
           "resolution": "tmp@0.2.7"
         },
         "undici": {
-          "specifier": "^8.11.2",
+          "specifier": "^8.12.4",
           "resolution": "undici@8.12.4"
         }
       }
@@ -6023,7 +5963,7 @@
       "resolved": "https://registry.npmjs.org/util-deprecate/-/util-deprecate-1.0.2.tgz",
       "integrity": "sha512-EPD5q1uXyFxJpCrLnCc1nHnq3gOa6DZBocAIiI2TaSCA7VCJ1UJDMagCzIkXNsUYfD1daK//LTEQ8xiIbrHtcw=="
     },
-    "vite@8.3.8(9012776e006ef86dbd80bd8b746b9f8a5b0e825ae84bbe3e6043be4fca7d26b6)#19bc7117de09babefb4e404fe98be144e679909ab78dfa67e308d0cb26121a6f": {
+    "vite@8.3.8(d3308a991af3b60b1d63e5cfaf0a8a0b296b52300a351f30dede7403b15bc95c)#2b09d18e8ef60598a27f41167eb62a58613530ac08439611e775c5850f5eaf96": {
       "name": "vite",
       "version": "8.3.8",
       "resolved": "https://registry.npmjs.org/vite/-/vite-8.3.8.tgz",
@@ -6109,13 +6049,13 @@
         }
       },
       "peerContext": {
-        "@types/node": "26.6.6"
+        "@types/node": "26.6.11"
       },
       "resolutionContext": {
-        "@types/node": "@types/node@26.6.6"
+        "@types/node": "@types/node@26.6.11"
       }
     },
-    "vite@8.3.8(9012776e006ef86dbd80bd8b746b9f8a5b0e825ae84bbe3e6043be4fca7d26b6)#c5826875b6affaa96c0a0e9fd9aff5a83a40d0dabca257c6fd0e8debd4779c2a": {
+    "vite@8.3.8(d3308a991af3b60b1d63e5cfaf0a8a0b296b52300a351f30dede7403b15bc95c)#d8a7abfa46162a645bfb863ad44e2cf9dd565b2f3d9e23cd7259217ffd62c74d": {
       "name": "vite",
       "version": "8.3.8",
       "resolved": "https://registry.npmjs.org/vite/-/vite-8.3.8.tgz",
@@ -6201,25 +6141,25 @@
         }
       },
       "peerContext": {
-        "@types/node": "26.6.6"
+        "@types/node": "26.6.11"
       },
       "resolutionContext": {
-        "@types/node": "@types/node@26.6.6"
+        "@types/node": "@types/node@26.6.11"
       }
     },
-    "vitest@5.1.0(b74cebf31ef9f023d13c8f4a7dfbd61f90ec11451e4f75f9bf389227f50ece3b)": {
+    "vitest@5.1.2(13295cd4417720ac871639f64d3d2015a5775c336ca7d5bdf1f13ce9804a1a95)": {
       "name": "vitest",
-      "version": "5.1.0",
-      "resolved": "https://registry.npmjs.org/vitest/-/vitest-5.1.0.tgz",
-      "integrity": "sha512-MzmNFnrwa8v8lF1bLxw3UJ4EREwVOVb75VqJZmUDRjJ6EluK/x9th7qTbaeDk41WxE1GxWqmTXcdsfobfH5sOA==",
+      "version": "5.1.2",
+      "resolved": "https://registry.npmjs.org/vitest/-/vitest-5.1.2.tgz",
+      "integrity": "sha512-VIa2wXV208WraXUbzH+dQUrGcFpPuaiRA8HlhXS8R6/sy9cynw6OMqGj8fmAlH1hot7huTCtWUE14+FdXU3eLw==",
       "dependencies": {
         "@types/chai": {
           "specifier": "^5.2.2",
           "resolution": "@types/chai@5.2.3"
         },
         "@vitest/mocker": {
-          "specifier": "5.1.0",
-          "resolution": "@vitest/mocker@5.1.0(567f9f47dfbdabdea2a0dde42f371b6879433d1d14cef620dcee9e779fd104df)"
+          "specifier": "5.1.2",
+          "resolution": "@vitest/mocker@5.1.2(567f9f47dfbdabdea2a0dde42f371b6879433d1d14cef620dcee9e779fd104df)"
         },
         "chai": {
           "specifier": "^6.3.0",
@@ -6234,7 +6174,7 @@
           "resolution": "expect-type@1.4.0"
         },
         "magic-string": {
-          "specifier": "^1.4.3",
+          "specifier": "^1.4.5",
           "resolution": "magic-string@1.4.5"
         },
         "obug": {
@@ -6250,7 +6190,7 @@
           "resolution": "std-env@4.3.0"
         },
         "tinybench": {
-          "specifier": "^6.2.2",
+          "specifier": "^6.2.3",
           "resolution": "tinybench@6.2.3"
         },
         "tinyexec": {
@@ -6270,12 +6210,12 @@
         "@edge-runtime/vm": "*",
         "@opentelemetry/api": "^1.9.0",
         "@types/node": "^22.0.0 || >=24.0.0",
-        "@vitest/browser-playwright": "5.1.0",
-        "@vitest/browser-preview": "5.1.0",
+        "@vitest/browser-playwright": "5.1.2",
+        "@vitest/browser-preview": "5.1.2",
         "@vitest/browser-webdriverio": "^5.0.0-beta.5 || >=5.0.0",
-        "@vitest/coverage-istanbul": "5.1.0",
-        "@vitest/coverage-v8": "5.1.0",
-        "@vitest/ui": "5.1.0",
+        "@vitest/coverage-istanbul": "5.1.2",
+        "@vitest/coverage-v8": "5.1.2",
+        "@vitest/ui": "5.1.2",
         "happy-dom": "*",
         "jsdom": "*",
         "vite": "^6.4.0 || ^7.0.0 || ^8.0.0"
@@ -6319,11 +6259,11 @@
         }
       },
       "peerContext": {
-        "@types/node": "26.6.6",
+        "@types/node": "26.6.11",
         "vite": "8.3.8"
       },
       "resolutionContext": {
-        "@types/node": "@types/node@26.6.6",
+        "@types/node": "@types/node@26.6.11",
         "vite": "vite@8.3.8"
       }
     },
