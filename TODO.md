@@ -144,6 +144,9 @@ Since (2026-10-03):
       without the native-addons plugin, so #lib/validate-externals.ts makes resvg external there alone
       (primate-bugs/19, primate#371). Pele 1.13 moves together with streampack's, ui-pudl's and clientjs's copies;
       a parse error at the end now names the last line with content
+- [x] Primate 0.46 and the rest current (#119). The resvg workaround stays: without it, `primate
+      build` passes on macOS but the Linux image build fails on resvg's .node files
+      (primate-bugs/19)
 - [x] The Atlas's props carry the API's layout, not its drawing: the view draws the map from it
       (#lib/atlas-map.ts, safe in the browser), so the props are about half what they were (245 KB
       to 123 KB for 248 places). Primate has no way to leave one view's props out of hydration
